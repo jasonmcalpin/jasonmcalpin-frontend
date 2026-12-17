@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title description">
+  <title id="title">Can smaller models maintain software? Nine-stage engineering experiment</title>
+  <desc id="description">Qwen3 8B · no skills: S1 passed, S2 passed, S3 passed, S4 did not pass, S5 did not pass, S6 did not pass, S7 did not pass, S8 did not pass, S9 did not pass. Qwen3 8B · skills: S1 passed, S2 passed, S3 passed, S4 did not pass, S5 did not pass, S6 did not pass, S7 did not pass, S8 did not pass, S9 did not pass. Qwen4 35B · no skills: S1 passed, S2 passed, S3 passed, S4 passed, S5 passed, S6 passed, S7 passed, S8 passed, S9 did not pass. Qwen4 35B · skills: S1 passed, S2 passed, S3 passed, S4 did not pass, S5 passed, S6 passed, S7 passed, S8 partial, S9 not executed. Recorded historical stage outcomes for the embedded-definition baseline; not a qualification result.</desc>
+  <rect width="1100" height="620" fill="#101d2c"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f0f5fa">
+    <text x="40" y="61" font-size="36" font-weight="700">Can smaller models maintain software?</text>
+    <text x="40" y="100" font-size="24" fill="#bac9dc">Nine cumulative stages · embedded starting project</text>
+    <path d="M40 123H1060" stroke="#33465b" stroke-width="2"/>
+    <g font-size="21" font-weight="600" fill="#bac9dc" text-anchor="middle">
+      <text x="390" y="154">S1</text>
+      <text x="450" y="154">S2</text>
+      <text x="510" y="154">S3</text>
+      <text x="570" y="154">S4</text>
+      <text x="630" y="154">S5</text>
+      <text x="690" y="154">S6</text>
+      <text x="750" y="154">S7</text>
+      <text x="810" y="154">S8</text>
+      <text x="870" y="154">S9</text>
+      <text x="980" y="154">Passed</text>
+    </g>
+    <g><text x="40" y="208" font-size="25" font-weight="600">Qwen3 8B · no skills</text>
+      <rect x="365" y="177" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="390" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="425" y="177" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="450" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="485" y="177" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="510" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="545" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="570" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="605" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="630" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="665" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="690" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="725" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="750" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="785" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="810" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="845" y="177" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="870" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <text x="980" y="209" font-size="30" font-weight="700" text-anchor="middle">3/9</text></g>
+    <g><text x="40" y="282" font-size="25" font-weight="600">Qwen3 8B · skills</text>
+      <rect x="365" y="251" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="390" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="425" y="251" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="450" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="485" y="251" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="510" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="545" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="570" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="605" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="630" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="665" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="690" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="725" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="750" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="785" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="810" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="845" y="251" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="870" y="283" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <text x="980" y="283" font-size="30" font-weight="700" text-anchor="middle">3/9</text></g>
+    <g><text x="40" y="356" font-size="25" font-weight="600">Qwen4 35B · no skills</text>
+      <rect x="365" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="390" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="425" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="450" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="485" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="510" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="545" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="570" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="605" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="630" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="665" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="690" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="725" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="750" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="785" y="325" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="810" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="845" y="325" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="870" y="357" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <text x="980" y="357" font-size="30" font-weight="700" text-anchor="middle">8/9</text></g>
+    <g><text x="40" y="430" font-size="25" font-weight="600">Qwen4 35B · skills</text>
+      <rect x="365" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="390" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="425" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="450" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="485" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="510" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="545" y="399" width="50" height="48" rx="7" fill="#472b36" stroke="#f8a6b5" stroke-width="1.5"/><text x="570" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#f8a6b5">×</text>
+      <rect x="605" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="630" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="665" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="690" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="725" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="750" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
+      <rect x="785" y="399" width="50" height="48" rx="7" fill="#433920" stroke="#f3d184" stroke-width="1.5"/><text x="810" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#f3d184">◐</text>
+      <rect x="845" y="399" width="50" height="48" rx="7" fill="#253141" stroke="#aab7c9" stroke-width="1.5"/><text x="870" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#aab7c9">–</text>
+      <text x="980" y="431" font-size="30" font-weight="700" text-anchor="middle">6/9</text></g>
+    <path d="M40 470H1060" stroke="#33465b" stroke-width="2"/>
+    <g><rect x="40" y="492" width="32" height="32" rx="5" fill="#163e37" stroke="#83e6c2"/><text x="56" y="515" text-anchor="middle" fill="#83e6c2" font-size="23" font-weight="700">✓</text><text x="82" y="515" font-size="22">Passed</text></g>
+    <g><rect x="270" y="492" width="32" height="32" rx="5" fill="#472b36" stroke="#f8a6b5"/><text x="286" y="515" text-anchor="middle" fill="#f8a6b5" font-size="23" font-weight="700">×</text><text x="312" y="515" font-size="22">Did not pass</text></g>
+    <g><rect x="540" y="492" width="32" height="32" rx="5" fill="#433920" stroke="#f3d184"/><text x="556" y="515" text-anchor="middle" fill="#f3d184" font-size="23" font-weight="700">◐</text><text x="582" y="515" font-size="22">Partial</text></g>
+    <g><rect x="760" y="492" width="32" height="32" rx="5" fill="#253141" stroke="#aab7c9"/><text x="776" y="515" text-anchor="middle" fill="#aab7c9" font-size="23" font-weight="700">–</text><text x="802" y="515" font-size="22">Not executed</text></g>
+    <text x="40" y="561" font-size="21" fill="#bac9dc">Browser Model Lab · Dec 15, 2026 · Recorded stage outcomes</text>
+    <text x="40" y="590" font-size="21" fill="#bac9dc">Counts are out of nine planned stages; no complete trajectory passed.</text>
+  </g>
+</svg>

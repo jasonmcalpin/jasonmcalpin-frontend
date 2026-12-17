@@ -200,6 +200,7 @@
 .consulting-writing-card__image { height: 210px; overflow: hidden; }
 .consulting-writing-card__image .optimized-image { width: 100%; height: 100%; }
 .consulting-writing-card__image img { width: 100%; height: 100%; object-fit: cover; }
+.consulting-writing-card__image img[src$=".svg"] { object-fit: contain; }
 .consulting-writing-card__body { padding: 1.65rem; display: flex; flex-direction: column; flex: 1; }
 .consulting-writing-card__body h3 { margin: .55rem 0 .8rem; }
 .consulting-writing-card__body h3 a { color: #1b313b; text-decoration: none; }
