@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "slm-software-maintenance-2026-12-17-native",
+  "version": "1",
+  "campaignDate": "2026-12-17",
+  "title": "Can Small Language Models Actually Maintain Software?",
+  "author": "Jason McAlpin",
+  "articlePath": "/bytes/can-small-language-models-actually-maintain-software",
+  "articleUrl": "https://jasonmcalpin.com/bytes/can-small-language-models-actually-maintain-software",
+  "scope": "Corrected v3 native GGUF primary study; distinct from December 15 historical reference data. Compact article projection, not the full source artifacts.",
+  "sourceRepository": "https://github.com/jasonmcalpin/browser-model-lab",
+  "evidenceRevision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+  "coverage": {
+    "primaryConditions": 26,
+    "newSmallPrimaryConditions": 20,
+    "referencePrimaryConditions": 6,
+    "plannedPrimaryStages": 234,
+    "completeStages": 57,
+    "passedStages": 20,
+    "measuredFailedStages": 37,
+    "partialStages": 17,
+    "unexecutedStages": 160,
+    "conditionalFallbackConditions": 20,
+    "conditionalFallbackConditionsExecuted": 0,
+    "requestRecords": 409
+  },
+  "resources": [
+    {
+      "path": "models.json",
+      "description": "13 exact declared model cards and runtime settings.",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "tests.json",
+      "description": "Scenario, policy, guidance and corrected acceptance source.",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "results.json",
+      "description": "26 primary trajectories, 234 stage outcomes, token totals; full evidence linked.",
+      "mediaType": "application/json"
+    },
+    {
+      "path": "methodology.md",
+      "description": "Reproduction, limitations and authoritative evidence.",
+      "mediaType": "text/markdown"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.json",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.json",
+      "gitBlobSha": "992f13366b3789e9d3215ffdcf58bc70a0e90a7f"
+    },
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.md",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.md",
+      "gitBlobSha": "3ae8ed80efb106b5935992fe70592fb48df161ff"
+    },
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.svg",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.svg",
+      "gitBlobSha": "8425582381a4886aa5e4e365648cadd85a2cb61a"
+    },
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.md",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.md",
+      "gitBlobSha": "580e136a4f8c768ed4543100e606b3d81a5dd88e"
+    }
+  ],
+  "historicalSnapshot": "/research/slm-software-maintenance/2026-12-15/manifest.json",
+  "limitations": [
+    "Single fixed-order trial per condition; one correlated project. No population intervals or causal guidance claims.",
+    "Historical December 15 results are not pooled or rescored; corrected v3 acceptance differs.",
+    "Only S1 is a blocking prerequisite; subsequent ordinary stage failures retain flawed state and continue, unless execution cannot safely continue.",
+    "Partial and unexecuted stages are unmeasured; null is not false. Gemma3 and Gemma4 input-count mismatches are adapter limitations, not demonstrated task failures.",
+    "Quantization, template, runtime, cache history and order differ. Gemma4 E2B instruction was added after prior results with its own freeze; not the inaccessible roleplay checkpoint.",
+    "The Qwen3-8B guided reference briefly overlapped a preview compiler; timing confounded. Resource samples are shared/lifetime, not stage-exclusive.",
+    "Node/ONNX GPU queue faults remain unresolved; ONNX results are excluded. No engineering or security qualification."
+  ]
+}

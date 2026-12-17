@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "slm-software-maintenance-2026-12-15-reference",
+  "version": "1",
+  "campaignDate": "2026-12-15",
+  "title": "Can Small Language Models Actually Maintain Software?",
+  "author": "Jason McAlpin",
+  "articlePath": "/bytes/can-small-language-models-actually-maintain-software",
+  "articleUrl": "https://jasonmcalpin.com/bytes/can-small-language-models-actually-maintain-software",
+  "scope": "Article subset: four reference-condition trajectories using the shared embedded-definition starting project. Other reference and diagnostic rows are in the full BML report, not in this subset.",
+  "sourceRepository": "https://github.com/jasonmcalpin/browser-model-lab",
+  "frozenInputsRevision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+  "evidenceRevision": "6746b41e960aac830d52525034f42a743e282b3f",
+  "sourceManifest": {
+    "path": "experiments/engineering-lab/reference-manifest.json",
+    "revision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+    "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/64399b37adfb27225a6888ceae9c841fce1f0889/experiments/engineering-lab/reference-manifest.json",
+    "gitBlobSha": "bf6d7ba819e92e5d2142b5745b99a6f4c1f3cff0"
+  },
+  "resources": [
+    {
+      "path": "models.json",
+      "mediaType": "application/json",
+      "description": "Model cards and runtime settings for both evaluated model configurations."
+    },
+    {
+      "path": "tests.json",
+      "mediaType": "application/json",
+      "description": "Frozen scenario, execution policy and guidance definitions."
+    },
+    {
+      "path": "results.json",
+      "mediaType": "application/json",
+      "description": "Four reference trajectories and 36 planned stage outcomes; recorded scores and costs."
+    },
+    {
+      "path": "methodology.md",
+      "mediaType": "text/markdown",
+      "description": "Scope, reproducibility instructions, caveats and authoritative evidence links."
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/benchmarks/engineering-lab-mini-2026-12-15.generated.json",
+      "revision": "6746b41e960aac830d52525034f42a743e282b3f",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/6746b41e960aac830d52525034f42a743e282b3f/docs/benchmarks/engineering-lab-mini-2026-12-15.generated.json",
+      "gitBlobSha": "050d55356a5b28b2579e6ae127831caa0b2f8d05"
+    },
+    {
+      "path": "docs/benchmarks/engineering-lab-mini-2026-12-15.md",
+      "revision": "6746b41e960aac830d52525034f42a743e282b3f",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/6746b41e960aac830d52525034f42a743e282b3f/docs/benchmarks/engineering-lab-mini-2026-12-15.md",
+      "gitBlobSha": "43aef1babaac0cef7ba80fae6eba26c4f6e96865"
+    },
+    {
+      "path": "docs/benchmarks/verification/engineering-failure-semantics-2026-12-15/README.md",
+      "revision": "6746b41e960aac830d52525034f42a743e282b3f",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/6746b41e960aac830d52525034f42a743e282b3f/docs/benchmarks/verification/engineering-failure-semantics-2026-12-15/README.md",
+      "gitBlobSha": "10b7f8ae428e3d99cefaa657126e1fcc0c6820a4"
+    },
+    {
+      "path": "docs/benchmarks/verification/engineering-lab-review-2026-12-15/README.md",
+      "revision": "6746b41e960aac830d52525034f42a743e282b3f",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/6746b41e960aac830d52525034f42a743e282b3f/docs/benchmarks/verification/engineering-lab-review-2026-12-15/README.md",
+      "gitBlobSha": "97b57e5dee7155bc79f5b685b3e820de0f068d82"
+    }
+  ],
+  "limitations": [
+    "Historical scores are as recorded, not rescored under the corrected v3 acceptance contract. Loader-only negatives were separately identified by the failure-semantics audit; unknown functional measurements must not be interpreted as zero or demonstrated failures.",
+    "Call reports are cooperative-process observations, not authenticated returns against adversarial JavaScript. Historical per-call cleanup lacks affirmative evidence under the corrected lifecycle contract.",
+    "No engineering qualification is supported. One project domain, correlated stages, no independent project sample. Guidance order and cache reuse confound causal comparisons.",
+    "A partial or unexecuted stage retains null for passed. Unavailable token accounting remains null."
+  ]
+}

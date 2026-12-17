@@ -1,0 +1,1904 @@
+{
+  "schemaVersion": 1,
+  "scope": "Compact article projection: 26 primary trajectories, 234 stage slots. Per-stage pass/null and completion status extracted from BML's verified generated SVG; trajectory totals from the generated Markdown. Full per-request evidence and 180 separately planned fallback slots are linked, not duplicated.",
+  "campaignRevision": "engineering-supplemental-native-comparison-v3-2026-12-17",
+  "projectionRevision": "supplemental-native-stage-results-v2",
+  "evidenceRevision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+  "coverage": {
+    "primaryConditions": 26,
+    "newSmallPrimaryConditions": 20,
+    "referencePrimaryConditions": 6,
+    "plannedPrimaryStages": 234,
+    "completeStages": 57,
+    "passedStages": 20,
+    "measuredFailedStages": 37,
+    "partialStages": 17,
+    "unexecutedStages": 160,
+    "conditionalFallbackConditions": 20,
+    "conditionalFallbackConditionsExecuted": 0,
+    "requestRecords": 409
+  },
+  "source": {
+    "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.json",
+    "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+    "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.json",
+    "gitBlobSha": "992f13366b3789e9d3215ffdcf58bc70a0e90a7f"
+  },
+  "projectionSources": [
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.md",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.md",
+      "gitBlobSha": "3ae8ed80efb106b5935992fe70592fb48df161ff"
+    },
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.svg",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.generated.svg",
+      "gitBlobSha": "8425582381a4886aa5e4e365648cadd85a2cb61a"
+    },
+    {
+      "path": "docs/benchmarks/engineering-supplemental-native-2026-12-17.md",
+      "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+      "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/docs/benchmarks/engineering-supplemental-native-2026-12-17.md",
+      "gitBlobSha": "580e136a4f8c768ed4543100e606b3d81a5dd88e"
+    }
+  ],
+  "limitations": [
+    "Single fixed-order trial per condition; one correlated project. No population intervals or causal guidance claims.",
+    "Historical December 15 results are not pooled or rescored; corrected v3 acceptance differs.",
+    "Only S1 is a blocking prerequisite; subsequent ordinary stage failures retain flawed state and continue, unless execution cannot safely continue.",
+    "Partial and unexecuted stages are unmeasured; null is not false. Gemma3 and Gemma4 input-count mismatches are adapter limitations, not demonstrated task failures.",
+    "Quantization, template, runtime, cache history and order differ. Gemma4 E2B instruction was added after prior results with its own freeze; not the inaccessible roleplay checkpoint.",
+    "The Qwen3-8B guided reference briefly overlapped a preview compiler; timing confounded. Resource samples are shared/lifetime, not stage-exclusive.",
+    "Node/ONNX GPU queue faults remain unresolved; ONNX results are excluded. No engineering or security qualification."
+  ],
+  "trajectories": [
+    {
+      "model": "gguf-qwen3-0.6b",
+      "quantization": "Q8_0",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 1684,
+      "outputTokens": 61,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen3-0.6b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen3-0.6b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen3-0.6b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen3-0.6b",
+      "quantization": "Q8_0",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 4047,
+      "outputTokens": 140,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen3-0.6b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen3-0.6b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen3-0.6b-selected-skills.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen3-1.7b",
+      "quantization": "Q8_0",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 6115,
+      "outputTokens": 218,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen3-1.7b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen3-1.7b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen3-1.7b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen3-1.7b",
+      "quantization": "Q8_0",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 10825,
+      "outputTokens": 165,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen3-1.7b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen3-1.7b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen3-1.7b-selected-skills.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen35-0.8b",
+      "quantization": "Q8_0",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 11220,
+      "outputTokens": 522,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen35-0.8b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen35-0.8b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen35-0.8b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen35-0.8b",
+      "quantization": "Q8_0",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 20175,
+      "outputTokens": 223,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen35-0.8b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen35-0.8b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen35-0.8b-selected-skills.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen35-2b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 4399,
+      "outputTokens": 197,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen35-2b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen35-2b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen35-2b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-qwen35-2b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 19785,
+      "outputTokens": 161,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-qwen35-2b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-qwen35-2b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-qwen35-2b-selected-skills.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-gemma3-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 305,
+      "outputTokens": 17,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-gemma3-1b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-gemma3-1b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-gemma3-1b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-gemma3-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 1491,
+      "outputTokens": 8192,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-gemma3-1b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-gemma3-1b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-gemma3-1b-selected-skills.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-llama32-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 981,
+      "outputTokens": 31,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-llama32-1b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-llama32-1b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-llama32-1b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-llama32-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 2137,
+      "outputTokens": 13,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-llama32-1b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-llama32-1b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-llama32-1b-selected-skills.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-granite4-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 3851,
+      "outputTokens": 167,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-granite4-1b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-granite4-1b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-granite4-1b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-granite4-1b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 8475,
+      "outputTokens": 194,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-granite4-1b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-granite4-1b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-granite4-1b-selected-skills.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-lfm3-1.7b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 7845,
+      "outputTokens": 584,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-lfm3-1.7b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-lfm3-1.7b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-lfm3-1.7b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-lfm3-1.7b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 1,
+      "recordedAttempts": 9,
+      "completionStatus": "completed-with-failed-cases",
+      "inputTokens": 273634,
+      "outputTokens": 29892,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        }
+      ],
+      "plan": "eng-gguf-lfm3-1.7b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-lfm3-1.7b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-lfm3-1.7b-selected-skills.json"
+      },
+      "measuredFailedStages": 8,
+      "partialStages": 0,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-bonsai-1.7b",
+      "quantization": "Q1_0",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 1983,
+      "outputTokens": 264,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-bonsai-1.7b-none",
+      "planSource": {
+        "path": "plans/eng-gguf-bonsai-1.7b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-bonsai-1.7b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-bonsai-1.7b",
+      "quantization": "Q1_0",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 4229,
+      "outputTokens": 323,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gguf-bonsai-1.7b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gguf-bonsai-1.7b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gguf-bonsai-1.7b-selected-skills.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-gemma4-e2b-it",
+      "quantization": "Q4_0",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 615,
+      "outputTokens": 20,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gemma4-e2b-none",
+      "planSource": {
+        "path": "plans/eng-gemma4-e2b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gemma4-e2b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "gguf-gemma4-e2b-it",
+      "quantization": "Q4_0",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 1801,
+      "outputTokens": 20,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-gemma4-e2b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-gemma4-e2b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-gemma4-e2b-selected-skills.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 1,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "qwen3-4b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 0,
+      "recordedAttempts": 1,
+      "completionStatus": "partial",
+      "inputTokens": 3691,
+      "outputTokens": 116,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "unexecuted-prerequisite-failure",
+          "passed": null
+        }
+      ],
+      "plan": "eng-supplemental-qwen3-4b-none",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen3-4b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen3-4b-none.json"
+      },
+      "measuredFailedStages": 1,
+      "partialStages": 0,
+      "unexecutedStages": 8,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "qwen3-4b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 1,
+      "recordedAttempts": 9,
+      "completionStatus": "completed-with-failed-cases",
+      "inputTokens": 112774,
+      "outputTokens": 3240,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        }
+      ],
+      "plan": "eng-supplemental-qwen3-4b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen3-4b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen3-4b-selected-skills.json"
+      },
+      "measuredFailedStages": 8,
+      "partialStages": 0,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "qwen3-8b",
+      "quantization": "Q4_K_M",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 1,
+      "recordedAttempts": 9,
+      "completionStatus": "partial",
+      "inputTokens": 113704,
+      "outputTokens": 5422,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "partial",
+          "passed": null
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "partial",
+          "passed": null
+        }
+      ],
+      "plan": "eng-supplemental-qwen3-8b-none",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen3-8b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen3-8b-none.json"
+      },
+      "measuredFailedStages": 0,
+      "partialStages": 8,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "qwen3-8b",
+      "quantization": "Q4_K_M",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 3,
+      "recordedAttempts": 9,
+      "completionStatus": "completed-with-failed-cases",
+      "inputTokens": 154007,
+      "outputTokens": 4375,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        }
+      ],
+      "plan": "eng-supplemental-qwen3-8b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen3-8b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen3-8b-selected-skills.json"
+      },
+      "measuredFailedStages": 6,
+      "partialStages": 0,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": null,
+      "durationNote": "Not included in this compact projection; see full source JSON."
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "quantization": "UD-IQ4_XS",
+      "guidance": "none",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 7,
+      "recordedAttempts": 9,
+      "completionStatus": "completed-with-failed-cases",
+      "inputTokens": 100518,
+      "outputTokens": 6831,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        }
+      ],
+      "plan": "eng-supplemental-qwen4-35b-a3b-none",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen4-35b-a3b-none.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen4-35b-a3b-none.json"
+      },
+      "measuredFailedStages": 2,
+      "partialStages": 0,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": 17.7,
+      "durationNote": "Rounded trajectory duration from BML report"
+    },
+    {
+      "model": "qwen4-35b-a3b",
+      "quantization": "UD-IQ4_XS",
+      "guidance": "selected-skills",
+      "outputAllocation": 8192,
+      "contextAllocation": 32768,
+      "thinking": false,
+      "passedStages": 7,
+      "recordedAttempts": 9,
+      "completionStatus": "completed-with-failed-cases",
+      "inputTokens": 196663,
+      "outputTokens": 13402,
+      "stages": [
+        {
+          "id": "S1-contract",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S2-escape",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S3-definition",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S4-discovery",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S5-json",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S6-batch",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S7-refactor",
+          "completionStatus": "correct-completion",
+          "passed": true
+        },
+        {
+          "id": "S8-retirement",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        },
+        {
+          "id": "S9-extension",
+          "completionStatus": "completed-with-failed-cases",
+          "passed": false
+        }
+      ],
+      "plan": "eng-supplemental-qwen4-35b-a3b-selected-skills",
+      "planSource": {
+        "path": "plans/eng-supplemental-qwen4-35b-a3b-selected-skills.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/plans/eng-supplemental-qwen4-35b-a3b-selected-skills.json"
+      },
+      "measuredFailedStages": 2,
+      "partialStages": 0,
+      "unexecutedStages": 0,
+      "trajectoryDurationMinutes": 54.7,
+      "durationNote": "Rounded trajectory duration from BML report"
+    }
+  ]
+}
