@@ -75,6 +75,29 @@ for (const page of manifest) {
     assert(html.includes('"@type":"BlogPosting"'), page.path + ': invalid article schema');
     assert(html.includes('class="markdown-content'), page.path + ': article content not rendered');
     assert(html.includes('<p>'), page.path + ': article body missing');
+    // Research assets live outside /data/ so readers and crawlers can retrieve them directly.
+    for (const [, asset] of html.matchAll(/href="(\/research\/[^"]+)"/g)) {
+      if (!/^\/research\/[a-z0-9-]+\/[a-z0-9-]+\/[a-z0-9-]+\.(?:json|md)$/.test(asset))
+        throw new Error(page.path + ': invalid research asset path ' + asset);
+      const body = await readFile(join(dist, asset.slice(1)), 'utf8');
+      if (!body.trim()) throw new Error(page.path + ': empty research asset ' + asset);
+      if (asset.endsWith('.json')) {
+        const record = JSON.parse(body);
+        if (asset.endsWith('/manifest.json')) {
+          if (record.articlePath !== page.path || !Array.isArray(record.resources) || !record.resources.length)
+            throw new Error(page.path + ': invalid research manifest ' + asset);
+          for (const resource of record.resources) {
+            if (typeof resource.path !== 'string' || !/^[a-z0-9-]+\.(?:json|md)$/.test(resource.path))
+              throw new Error(page.path + ': invalid research resource path');
+            const resourceUrl = asset.slice(0, asset.lastIndexOf('/') + 1) + resource.path;
+            assert(html.includes('href="' + resourceUrl + '"'), page.path + ': missing research resource link ' + resourceUrl);
+            const resourceBody = await readFile(join(dist, resourceUrl.slice(1)), 'utf8');
+            if (!resourceBody.trim()) throw new Error(page.path + ': empty research resource ' + resourceUrl);
+            if (resource.path.endsWith('.json')) JSON.parse(resourceBody);
+          }
+        }
+      }
+    }
   }
   if (page.path.startsWith('/projects/') && page.path !== '/projects/') {
     assert(html.includes('"@type":"CreativeWork"'), page.path + ': project schema missing');

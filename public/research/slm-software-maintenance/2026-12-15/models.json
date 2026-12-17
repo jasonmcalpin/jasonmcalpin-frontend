@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "scope": "Two model cards used in the four shared embedded-baseline reference trajectories; declared artifact identity is not independently verified by successful inference.",
+  "frozenInputsRevision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+  "models": [
+    {
+      "id": "qwen3-8b",
+      "modelCardSource": {
+        "path": "experiments/extended-mini/qwen3-8b/model.json",
+        "revision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/64399b37adfb27225a6888ceae9c841fce1f0889/experiments/extended-mini/qwen3-8b/model.json",
+        "gitBlobSha": "c2b6ca654286b5ed288e99c311f64d0a1356f185"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "qwen3-8b",
+          "label": "Qwen3-8B Q4_K_M isolated Mini",
+          "modelId": "Qwen/Qwen3-8B-GGUF",
+          "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "qwen3",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 5027783488,
+          "compatibilityProfileId": "qwen3-nonthinking-native-v1",
+          "template": {
+            "kind": "qwen3",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "qwen3-nonthinking-native-v1",
+            "family": "qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974"
+            ]
+          },
+          "maxContextTokens": 40960
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/extended-mini/runtime-qwen3-8b-ctx32768.json",
+        "revision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/64399b37adfb27225a6888ceae9c841fce1f0889/experiments/extended-mini/runtime-qwen3-8b-ctx32768.json",
+        "gitBlobSha": "fbd64b872a992731a05f95ba3e080c772430e173"
+      },
+      "runtimeSettings": {
+        "model": "qwen3-8b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "extended-qwen3-8b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 31744,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ],
+      "note": "Runtime settings are a descriptive projection of the public frozen runtime config; supply your own endpoint and CORS configuration when reproducing."
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "modelCardSource": {
+        "path": "experiments/extended-mini/qwen4-hybrid/model.json",
+        "revision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/64399b37adfb27225a6888ceae9c841fce1f0889/experiments/extended-mini/qwen4-hybrid/model.json",
+        "gitBlobSha": "b4d05e5df92ea0314a7e59cf1a5cee616a210dbb"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "qwen4-35b-a3b",
+          "label": "Qwen4-35B-A3B UD-IQ4_XS (Mini experimental)",
+          "modelId": "unsloth/Qwen4-35B-A3B-GGUF",
+          "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+          "backend": "hybrid",
+          "dtype": "UD-IQ4_XS",
+          "pipelineTask": "text-generation",
+          "family": "qwen4exp",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 32036540704,
+          "compatibilityProfileId": "qwen4-nonthinking-native-v1",
+          "template": {
+            "kind": "qwen4",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "qwen4-nonthinking-native-v1",
+            "family": "qwen4exp",
+            "runtime": {
+              "kind": "external",
+              "dtype": "UD-IQ4_XS"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "lfm3-xml",
+              "tokenizerTools": true,
+              "callParser": "lfm3-xml",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+              "https://github.com/ggml-org/llama.cpp/commit/42db93ea2bf0b25015d3daa2013a007dd565610b"
+            ]
+          },
+          "maxContextTokens": 1048576
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/extended-mini/runtime-qwen4-hybrid-ctx32768.json",
+        "revision": "64399b37adfb27225a6888ceae9c841fce1f0889",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/64399b37adfb27225a6888ceae9c841fce1f0889/experiments/extended-mini/runtime-qwen4-hybrid-ctx32768.json",
+        "gitBlobSha": "dfacef6b55a8089362ad005c21bb494baabe06f3"
+      },
+      "runtimeSettings": {
+        "model": "qwen4-35b-a3b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "extended-qwen4-hybrid-ctx32768",
+        "inference": {
+          "gpuLayers": 8,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 31744,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ],
+      "note": "Runtime settings are a descriptive projection of the public frozen runtime config; supply your own endpoint and CORS configuration when reproducing."
+    }
+  ]
+}
