@@ -1,0 +1,1849 @@
+{
+  "schemaVersion": 1,
+  "scope": "13 native GGUF model cards and declared runtime profiles; actual artifact verification and observed runtime arguments are in the full source result.",
+  "evidenceRevision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+  "models": [
+    {
+      "id": "gguf-qwen3-0.6b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-qwen3-0.6b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-qwen3-0.6b/model.json",
+        "gitBlobSha": "40710171adc0b22e3569babf12ceb054847b3081"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "default": false,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-qwen3-0.6b",
+          "label": "Qwen3 0.6B Instruct Q8_0 supplemental Mini",
+          "modelId": "Qwen/Qwen3-0.6B-GGUF",
+          "revision": "23749fefcc72300e3a2ad315e1317431b06b590a",
+          "backend": "hybrid",
+          "dtype": "Q8_0",
+          "pipelineTask": "text-generation",
+          "family": "qwen3",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 639446688,
+          "compatibilityProfileId": "gguf-qwen3-0.6b-native-off-v1",
+          "template": {
+            "kind": "qwen3",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-qwen3-0.6b-native-off-v1",
+            "family": "qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q8_0"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/tree/23749fefcc72300e3a2ad315e1317431b06b590a"
+            ]
+          },
+          "maxContextTokens": 40960
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-qwen3-0.6b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-qwen3-0.6b.json",
+        "gitBlobSha": "21be3c794c3b5acabc8fb53aff2d77bd6f60a72d"
+      },
+      "runtimeSettings": {
+        "model": "gguf-qwen3-0.6b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-qwen3-0.6b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-qwen3-1.7b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-qwen3-1.7b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-qwen3-1.7b/model.json",
+        "gitBlobSha": "96f33c315f9980078654975a19c4f6721354169a"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-qwen3-1.7b",
+          "label": "Qwen3 1.7B Instruct Q8_0 supplemental Mini",
+          "modelId": "Qwen/Qwen3-1.7B-GGUF",
+          "revision": "90862c4b9d2787eaed51d12237eafdfe7c5f6077",
+          "backend": "hybrid",
+          "dtype": "Q8_0",
+          "pipelineTask": "text-generation",
+          "family": "qwen3",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 1834426016,
+          "compatibilityProfileId": "gguf-qwen3-1.7b-native-off-v1",
+          "template": {
+            "kind": "qwen3",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-qwen3-1.7b-native-off-v1",
+            "family": "qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q8_0"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/tree/90862c4b9d2787eaed51d12237eafdfe7c5f6077"
+            ]
+          },
+          "maxContextTokens": 40960
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-qwen3-1.7b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-qwen3-1.7b.json",
+        "gitBlobSha": "2868b84c4a4d7d3584f724b3b28c2f2f4ed0c813"
+      },
+      "runtimeSettings": {
+        "model": "gguf-qwen3-1.7b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-qwen3-1.7b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-qwen35-0.8b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-qwen35-0.8b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-qwen35-0.8b/model.json",
+        "gitBlobSha": "1032380fe58273a9632d1b34564038f20a6a6ddb"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-qwen35-0.8b",
+          "label": "Qwen3.5-0.8B Q8_0 supplemental Mini",
+          "modelId": "ggml-org/Qwen3.5-0.8B-GGUF",
+          "revision": "1c0b5292de5ccd62235595d1557c0d70d46c3d9d",
+          "backend": "hybrid",
+          "dtype": "Q8_0",
+          "pipelineTask": "text-generation",
+          "family": "qwen3.5",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-qwen35-0.8b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-qwen35-0.8b-native-off-v1",
+            "family": "qwen3.5",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q8_0"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "non-thinking",
+              "control": "template-managed",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/ggml-org/Qwen3.5-0.8B-GGUF/tree/1c0b5292de5ccd62235595d1557c0d70d46c3d9d"
+            ]
+          },
+          "approximateArtifactBytes": 833590240,
+          "maxContextTokens": 262144
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-qwen35-0.8b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-qwen35-0.8b.json",
+        "gitBlobSha": "913149d04dee4399e33553f058214a1203c4b647"
+      },
+      "runtimeSettings": {
+        "model": "gguf-qwen35-0.8b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-qwen35-0.8b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-qwen35-2b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-qwen35-2b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-qwen35-2b/model.json",
+        "gitBlobSha": "56224ef1b1c564e1bdc5ec056f6b1960efa930b5"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-qwen35-2b",
+          "label": "Qwen3.5-2B Q4_K_M supplemental Mini",
+          "modelId": "unsloth/Qwen3.5-2B-GGUF",
+          "revision": "f6d5376be1edb4d416d56da11e5397a961aca8ae",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "qwen3.5",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-qwen35-2b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-qwen35-2b-native-off-v1",
+            "family": "qwen3.5",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "non-thinking",
+              "control": "template-managed",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "visionProfile": {
+              "doSample": true,
+              "temperature": 0.7,
+              "topP": 0.8,
+              "topK": 20,
+              "minP": 0,
+              "presencePenalty": 1.5,
+              "repetitionPenalty": 1
+            },
+            "sources": [
+              "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/f6d5376be1edb4d416d56da11e5397a961aca8ae"
+            ]
+          },
+          "approximateArtifactBytes": 1280835840,
+          "maxContextTokens": 262144
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-qwen35-2b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-qwen35-2b.json",
+        "gitBlobSha": "2cd38287bde46d7856c8919cffaee8c6e7d59bee"
+      },
+      "runtimeSettings": {
+        "model": "gguf-qwen35-2b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-qwen35-2b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-gemma3-1b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-gemma3-1b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-gemma3-1b/model.json",
+        "gitBlobSha": "173cf650ec69fecf486eefc77f0ce123693aa55e"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-gemma3-1b",
+          "label": "Gemma 3 1b It Q4_K_M supplemental Mini",
+          "modelId": "ggml-org/gemma-3-1b-it-GGUF",
+          "revision": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "gemma3",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-gemma3-1b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-gemma3-1b-native-off-v1",
+            "family": "gemma3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": "unknown",
+              "defaultMode": "unknown",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/ggml-org/gemma-3-1b-it-GGUF/tree/f9c28bcd85737ffc5aef028638d3341d49869c27"
+            ]
+          },
+          "approximateArtifactBytes": 806058240,
+          "maxContextTokens": 32768
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-gemma3-1b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-gemma3-1b.json",
+        "gitBlobSha": "9eb6003f442e66f8a6dedf1bedbd7accd8dc3697"
+      },
+      "runtimeSettings": {
+        "model": "gguf-gemma3-1b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-gemma3-1b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-llama32-1b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-llama32-1b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-llama32-1b/model.json",
+        "gitBlobSha": "3a4c4f9906e27147d179a0e5673c9d3fcf914895"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-llama32-1b",
+          "label": "Llama 3.2 1B Instruct Q4_K_M supplemental Mini",
+          "modelId": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+          "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "llama3.2",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-llama32-1b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-llama32-1b-native-off-v1",
+            "family": "llama3.2",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": false,
+              "defaultMode": "non-thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/tree/067b946cf014b7c697f3654f621d577a3e3afd1c"
+            ]
+          },
+          "approximateArtifactBytes": 807694464,
+          "maxContextTokens": 131072
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-llama32-1b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-llama32-1b.json",
+        "gitBlobSha": "613b1b8e914cf71ee0ae1f9a997476b38f8b125a"
+      },
+      "runtimeSettings": {
+        "model": "gguf-llama32-1b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-llama32-1b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-granite4-1b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-granite4-1b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-granite4-1b/model.json",
+        "gitBlobSha": "8a6e4ac1346d8ce773a6810e6e126766fda2876f"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-granite4-1b",
+          "label": "Granite 4.0 1b Q4_K_M supplemental Mini",
+          "modelId": "ibm-granite/granite-4.0-1b-GGUF",
+          "revision": "638f3dd95f5183fadecdc7b57064b5f7eb6f8b87",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "granite4",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-granite4-1b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-granite4-1b-native-off-v1",
+            "family": "granite4",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": false,
+              "defaultMode": "non-thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/ibm-granite/granite-4.0-1b-GGUF/tree/638f3dd95f5183fadecdc7b57064b5f7eb6f8b87"
+            ]
+          },
+          "approximateArtifactBytes": 1023645440,
+          "maxContextTokens": 131072
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-granite4-1b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-granite4-1b.json",
+        "gitBlobSha": "dc346783bdc9cbc7c69d61b2adb29cbbe6b1a377"
+      },
+      "runtimeSettings": {
+        "model": "gguf-granite4-1b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-granite4-1b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-lfm3-1.7b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-lfm3-1.7b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-lfm3-1.7b/model.json",
+        "gitBlobSha": "57971fa9c844f53d3a8e7e27637543bece1055e3"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-lfm3-1.7b",
+          "label": "LFM3 1.7B Q4_K_M supplemental Mini",
+          "modelId": "LiquidAI/LFM3-1.7B-GGUF",
+          "revision": "cd0c74c575b5c416f3011b5b4c298077f26ca8c2",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "lfm3",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-lfm3-1.7b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-lfm3-1.7b-native-off-v1",
+            "family": "lfm3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "lfm3-xml",
+              "tokenizerTools": true,
+              "callParser": "lfm3-xml",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/LiquidAI/LFM3-1.7B-GGUF/tree/cd0c74c575b5c416f3011b5b4c298077f26ca8c2"
+            ]
+          },
+          "approximateArtifactBytes": 1099627808,
+          "maxContextTokens": 262144
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-lfm3-1.7b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-lfm3-1.7b.json",
+        "gitBlobSha": "5e618ce1294ab87030cf074db59213f060ed326b"
+      },
+      "runtimeSettings": {
+        "model": "gguf-lfm3-1.7b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-lfm3-1.7b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-bonsai-1.7b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gguf/cards/gguf-bonsai-1.7b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/cards/gguf-bonsai-1.7b/model.json",
+        "gitBlobSha": "b47d08c274bd4ea35751bbab942027741f9f33a4"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-bonsai-1.7b",
+          "label": "Bonsai-1.7B Q1_0 supplemental Mini",
+          "modelId": "prism-ml/Bonsai-1.7B-gguf",
+          "revision": "210a9e99f79cb184909d49595906526eb2b3dd9a",
+          "backend": "hybrid",
+          "dtype": "Q1_0",
+          "pipelineTask": "text-generation",
+          "family": "bonsai-qwen3",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-bonsai-1.7b-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-bonsai-1.7b-native-off-v1",
+            "family": "bonsai-qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q1_0"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "non-thinking",
+              "control": "template-managed",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/prism-ml/Bonsai-1.7B-gguf/tree/210a9e99f79cb184909d49595906526eb2b3dd9a"
+            ]
+          },
+          "approximateArtifactBytes": 248302272,
+          "maxContextTokens": 32768
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gguf/runtime/gguf-bonsai-1.7b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gguf/runtime/gguf-bonsai-1.7b.json",
+        "gitBlobSha": "96ec08f2d6dc510efbb9db695b4acfdbdb3f2f98"
+      },
+      "runtimeSettings": {
+        "model": "gguf-bonsai-1.7b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-bonsai-1.7b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "gguf-gemma4-e2b-it",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental-gemma4/cards/gguf-gemma4-e2b-it/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gemma4/cards/gguf-gemma4-e2b-it/model.json",
+        "gitBlobSha": "49c9d8face90d69e996608556a07ffa24c1205ad"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "gguf-gemma4-e2b-it",
+          "label": "Gemma4 E2B instruction family Q4_0 supplemental Mini",
+          "modelId": "ggml-org/gemma-4-E2B-it-GGUF",
+          "revision": "2a8538c2e2d4687953a86c422c7c623cfd022880",
+          "backend": "hybrid",
+          "dtype": "Q4_0",
+          "pipelineTask": "text-generation",
+          "family": "gemma4",
+          "adapterId": "declarative-v1",
+          "compatibilityProfileId": "gguf-gemma4-e2b-it-native-off-v1",
+          "template": {
+            "kind": "hf-chat-template"
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "gguf-gemma4-e2b-it-native-off-v1",
+            "family": "gemma4",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_0"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": "unknown",
+              "defaultMode": "unknown",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/tree/2a8538c2e2d4687953a86c422c7c623cfd022880"
+            ]
+          },
+          "approximateArtifactBytes": 2841481184,
+          "maxContextTokens": 131072
+        },
+        "default": false
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental-gemma4/runtime/gguf-gemma4-e2b-it.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental-gemma4/runtime/gguf-gemma4-e2b-it.json",
+        "gitBlobSha": "2abd8f26ceb3778d2f63da5055dc634ec3866361"
+      },
+      "runtimeSettings": {
+        "model": "gguf-gemma4-e2b-it",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-gguf-gemma4-e2b-it-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "qwen3-4b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental/cards/qwen3-4b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/cards/qwen3-4b/model.json",
+        "gitBlobSha": "7cec999aac85da783200095fc3d7ca5b6cd6210d"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "qwen3-4b",
+          "label": "Qwen3-4B Q4_K_M isolated Mini",
+          "modelId": "Qwen/Qwen3-4B-GGUF",
+          "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "qwen3",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 2497280256,
+          "compatibilityProfileId": "qwen3-nonthinking-native-v1",
+          "template": {
+            "kind": "qwen3",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "qwen3-nonthinking-native-v1",
+            "family": "qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/Qwen/Qwen3-4B-GGUF/tree/bc640142c66e1fdd12af0bd68f40445458f3869b"
+            ]
+          },
+          "maxContextTokens": 40960
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental/runtime/qwen3-4b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/runtime/qwen3-4b.json",
+        "gitBlobSha": "cc8e0ca741209fd6a8b92d96c429ac90f8b25950"
+      },
+      "runtimeSettings": {
+        "model": "qwen3-4b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-supplemental-qwen3-4b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "qwen3-8b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental/cards/qwen3-8b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/cards/qwen3-8b/model.json",
+        "gitBlobSha": "c2b6ca654286b5ed288e99c311f64d0a1356f185"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "qwen3-8b",
+          "label": "Qwen3-8B Q4_K_M isolated Mini",
+          "modelId": "Qwen/Qwen3-8B-GGUF",
+          "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+          "backend": "hybrid",
+          "dtype": "Q4_K_M",
+          "pipelineTask": "text-generation",
+          "family": "qwen3",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 5027783488,
+          "compatibilityProfileId": "qwen3-nonthinking-native-v1",
+          "template": {
+            "kind": "qwen3",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "qwen3-nonthinking-native-v1",
+            "family": "qwen3",
+            "runtime": {
+              "kind": "external",
+              "dtype": "Q4_K_M"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "tagged-json",
+              "tokenizerTools": true,
+              "callParser": "json-or-tagged-json",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/Qwen/Qwen3-8B-GGUF/tree/7c41481f57cb95916b40956ab2f0b139b296d974"
+            ]
+          },
+          "maxContextTokens": 40960
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental/runtime/qwen3-8b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/runtime/qwen3-8b.json",
+        "gitBlobSha": "ba80a8d3f73d117eb6ee3043955a427864543f53"
+      },
+      "runtimeSettings": {
+        "model": "qwen3-8b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-supplemental-qwen3-8b-ctx32768",
+        "inference": {
+          "gpuLayers": 99,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 120000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "modelCardSource": {
+        "path": "experiments/engineering-supplemental/cards/qwen4-35b-a3b/model.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/cards/qwen4-35b-a3b/model.json",
+        "gitBlobSha": "b4d05e5df92ea0314a7e59cf1a5cee616a210dbb"
+      },
+      "modelCard": {
+        "schemaVersion": 4,
+        "runOrder": 10,
+        "candidate": {
+          "id": "qwen4-35b-a3b",
+          "label": "Qwen4-35B-A3B UD-IQ4_XS (Mini experimental)",
+          "modelId": "unsloth/Qwen4-35B-A3B-GGUF",
+          "revision": "3260a77d6f04ad2a5b227b1915b6a1d148140fad",
+          "backend": "hybrid",
+          "dtype": "UD-IQ4_XS",
+          "pipelineTask": "text-generation",
+          "family": "qwen4exp",
+          "adapterId": "declarative-v1",
+          "approximateArtifactBytes": 32036540704,
+          "compatibilityProfileId": "qwen4-nonthinking-native-v1",
+          "template": {
+            "kind": "qwen4",
+            "enableThinking": false
+          },
+          "structuredOutput": "json-fallback",
+          "compatibilityProfile": {
+            "id": "qwen4-nonthinking-native-v1",
+            "family": "qwen4exp",
+            "runtime": {
+              "kind": "external",
+              "dtype": "UD-IQ4_XS"
+            },
+            "chat": {
+              "promptPlacement": "preserve-roles",
+              "historyReasoning": "template-managed",
+              "renderer": "tokenizer-template"
+            },
+            "tools": {
+              "mode": "native-template",
+              "callFormat": "lfm3-xml",
+              "tokenizerTools": true,
+              "callParser": "lfm3-xml",
+              "definitionFormat": "openai-functions"
+            },
+            "reasoning": {
+              "supported": true,
+              "defaultMode": "thinking",
+              "control": "enable_thinking",
+              "enabledForBenchmark": false
+            },
+            "profiles": {
+              "production": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "direct": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              },
+              "tool": {
+                "doSample": false,
+                "temperature": 0,
+                "topP": 1
+              }
+            },
+            "adapterId": "declarative-v1",
+            "sources": [
+              "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+              "https://github.com/ggml-org/llama.cpp/commit/42db93ea2bf0b25015d3daa2013a007dd565610b"
+            ]
+          },
+          "maxContextTokens": 1048576
+        }
+      },
+      "runtimeSource": {
+        "path": "experiments/engineering-supplemental/runtime/qwen4-35b-a3b.json",
+        "revision": "85c5ed795c17f70e83595c85acdde06614cb668d",
+        "url": "https://github.com/jasonmcalpin/browser-model-lab/blob/85c5ed795c17f70e83595c85acdde06614cb668d/experiments/engineering-supplemental/runtime/qwen4-35b-a3b.json",
+        "gitBlobSha": "1d1590bf2b3d30f7f4d1a9bd6bf9b601e46cfd09"
+      },
+      "runtimeSettings": {
+        "model": "qwen4-35b-a3b",
+        "engine": "llama-cpp",
+        "engineVersion": "42db93ea2bf0b25015d3daa2013a007dd565610b",
+        "accelerator": "hybrid",
+        "context": 32768,
+        "configurationId": "engineering-supplemental-qwen4-35b-a3b-ctx32768",
+        "inference": {
+          "gpuLayers": 8,
+          "lazyMode": "on",
+          "loadMode": "mmap",
+          "parallel": 1,
+          "specType": "none",
+          "threads": 8,
+          "batch": 128,
+          "ubatch": 128,
+          "flashAttention": "on",
+          "thinking": false,
+          "temperature": 0,
+          "topP": 1,
+          "topK": 0,
+          "minP": 0,
+          "fit": "off",
+          "logVerbosity": 4,
+          "repetitionPenalty": 1
+        },
+        "hardware": {
+          "manufacturer": "GMKtec",
+          "product": "NucBox K8 Plus",
+          "cpu": "AMD Ryzen 7 8845HS",
+          "logicalCpus": 16,
+          "osVisibleMemoryBytes": 30280863744,
+          "gpu": "AMD Radeon 780M Graphics (RADV PHOENIX)",
+          "vramReservedBytes": 3221225472,
+          "driver": "Mesa 25.3.6",
+          "vulkanApi": "1.4.328",
+          "ssd": "CT1000P3PSSD8",
+          "os": "Fedora Linux 43"
+        },
+        "plugin": "openai-compatible",
+        "inspection": "llama-cpp",
+        "capacity": {
+          "maxOutputTokens": 8192,
+          "minimumTokensPerSecond": 4,
+          "requestAllowanceMs": 120000,
+          "minimumInputTokensPerSecond": 10
+        },
+        "timeouts": {
+          "discoveryMs": 30000,
+          "totalMs": 3600000,
+          "idleMs": 900000
+        }
+      },
+      "runtimeOmissions": [
+        "endpoint",
+        "inference.corsOrigins"
+      ]
+    }
+  ]
+}
