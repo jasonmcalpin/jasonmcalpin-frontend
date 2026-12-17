@@ -4,12 +4,14 @@ import { join, resolve } from 'node:path';
 const published = resolve('public/data/byte-html');
 const bytes = JSON.parse(await readFile('public/data/bytes.json', 'utf8'));
 const index = JSON.parse(await readFile('public/data/bytes-index.json', 'utf8'));
+// The runtime index must expose the same newest-first order as the static listing.
+const expectedOrder = [...bytes].sort((a, b) => b.date.localeCompare(a.date));
 if (!Array.isArray(index) || index.length !== bytes.length ||
-    index.some((entry, i) => entry.slug !== bytes[i].slug ||
+    index.some((entry, i) => entry.slug !== expectedOrder[i].slug ||
       Object.hasOwn(entry, 'content') ||
       JSON.stringify(entry) !== JSON.stringify(
-        Object.fromEntries(Object.entries(bytes[i]).filter(([key]) => key !== 'content')))))
-  throw new Error('Runtime article index does not match the authored metadata catalog');
+        Object.fromEntries(Object.entries(expectedOrder[i]).filter(([key]) => key !== 'content')))))
+  throw new Error('Runtime article index does not match the authored metadata catalog in newest-first order');
 const expected = new Set(bytes.map(byte => byte.slug + '.html'));
 const actual = new Set(await readdir(published));
 const problems = [];

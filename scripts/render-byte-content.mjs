@@ -95,7 +95,8 @@ for (const byte of articles) {
 }
 // Runtime views only require metadata. Publish a lean index instead of
 // transferring every Markdown body just to render cards or find one slug.
-const index = articles.map(article =>
+// Match the static Bytes listing: newest publication date first (stable for ties).
+const index = [...articles].sort((a, b) => b.date.localeCompare(a.date)).map(article =>
   Object.fromEntries(Object.entries(article).filter(([key]) => key !== 'content'))
 );
 await writeFile(resolve('public/data/bytes-index.json'), JSON.stringify(index, null, 2) + '\n');
