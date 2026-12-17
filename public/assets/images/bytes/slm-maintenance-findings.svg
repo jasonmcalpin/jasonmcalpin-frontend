@@ -16,7 +16,7 @@
       <text x="750" y="154">S7</text>
       <text x="810" y="154">S8</text>
       <text x="870" y="154">S9</text>
-      <text x="980" y="154">Passed</text>
+      <text x="980" y="154">Pass</text>
     </g>
     <g><text x="40" y="208" font-size="25" font-weight="600">Qwen3 8B · no skills</text>
       <rect x="365" y="177" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="390" y="209" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
@@ -59,13 +59,13 @@
       <rect x="605" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="630" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
       <rect x="665" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="690" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
       <rect x="725" y="399" width="50" height="48" rx="7" fill="#163e37" stroke="#83e6c2" stroke-width="1.5"/><text x="750" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#83e6c2">✓</text>
-      <rect x="785" y="399" width="50" height="48" rx="7" fill="#433920" stroke="#f3d184" stroke-width="1.5"/><text x="810" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#f3d184">◐</text>
+      <rect x="785" y="399" width="50" height="48" rx="7" fill="#433920" stroke="#f3d184" stroke-width="1.5"/><path d="M802 431L818 415" fill="none" stroke="#f3d184" stroke-width="5" stroke-linecap="round"/>
       <rect x="845" y="399" width="50" height="48" rx="7" fill="#253141" stroke="#aab7c9" stroke-width="1.5"/><text x="870" y="431" text-anchor="middle" font-size="28" font-weight="700" fill="#aab7c9">–</text>
       <text x="980" y="431" font-size="30" font-weight="700" text-anchor="middle">6/9</text></g>
     <path d="M40 470H1060" stroke="#33465b" stroke-width="2"/>
-    <g><rect x="40" y="492" width="32" height="32" rx="5" fill="#163e37" stroke="#83e6c2"/><text x="56" y="515" text-anchor="middle" fill="#83e6c2" font-size="23" font-weight="700">✓</text><text x="82" y="515" font-size="22">Passed</text></g>
+    <g><rect x="40" y="492" width="32" height="32" rx="5" fill="#163e37" stroke="#83e6c2"/><text x="56" y="515" text-anchor="middle" fill="#83e6c2" font-size="23" font-weight="700">✓</text><text x="82" y="515" font-size="22">Pass</text></g>
     <g><rect x="270" y="492" width="32" height="32" rx="5" fill="#472b36" stroke="#f8a6b5"/><text x="286" y="515" text-anchor="middle" fill="#f8a6b5" font-size="23" font-weight="700">×</text><text x="312" y="515" font-size="22">Did not pass</text></g>
-    <g><rect x="540" y="492" width="32" height="32" rx="5" fill="#433920" stroke="#f3d184"/><text x="556" y="515" text-anchor="middle" fill="#f3d184" font-size="23" font-weight="700">◐</text><text x="582" y="515" font-size="22">Partial</text></g>
+    <g><rect x="540" y="492" width="32" height="32" rx="5" fill="#433920" stroke="#f3d184"/><path d="M550 514L562 502" fill="none" stroke="#f3d184" stroke-width="4" stroke-linecap="round"/><text x="582" y="515" font-size="22">Partial</text></g>
     <g><rect x="760" y="492" width="32" height="32" rx="5" fill="#253141" stroke="#aab7c9"/><text x="776" y="515" text-anchor="middle" fill="#aab7c9" font-size="23" font-weight="700">–</text><text x="802" y="515" font-size="22">Not executed</text></g>
     <text x="40" y="561" font-size="21" fill="#bac9dc">Browser Model Lab · Dec 15, 2026 · Recorded stage outcomes</text>
     <text x="40" y="590" font-size="21" fill="#bac9dc">Counts are out of nine planned stages; no complete trajectory passed.</text>
